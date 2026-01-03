@@ -1,0 +1,29 @@
+.create-trip-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.create-trip-form {
+    padding: var(--spacing-2xl);
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-md);
+}
+
+.button-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: var(--spacing-md);
+    margin-top: var(--spacing-xl);
+}
+
+@media (max-width: 768px) {
+
+    .input-row,
+    .button-row {
+        grid-template-columns: 1fr;
+    }
+}
